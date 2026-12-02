@@ -1,0 +1,50 @@
+{
+    "name": "neurophic/neurophic",
+    "description": "Official PHP client for the Neurophic memory API",
+    "keywords": [
+        "neurophic",
+        "memory",
+        "ai",
+        "sdk"
+    ],
+    "homepage": "https://neurophic.ai",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/neurophic/neurophic-php/issues",
+        "source": "https://github.com/neurophic/neurophic-php",
+        "docs": "https://neurophic.ai/docs/sdk/php"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8|^8.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Neurophic\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Neurophic\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    },
+    "minimum-stability": "stable"
+}
