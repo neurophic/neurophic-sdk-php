@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - 2026-12-01
+## 0.1.0 - 2026-12-02
 
 The first release: Laravel integration for the Neurophic memory API.
 
