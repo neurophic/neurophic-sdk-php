@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-02
+
+### Changed
+
+- Issues and source links now point at the `neurophic-sdk-php` monorepo, where development happens, instead of the read-only mirror.
+
 ## 0.1.0 - 2026-12-02
 
 The first release: a typed client for every endpoint of the Neurophic memory API.

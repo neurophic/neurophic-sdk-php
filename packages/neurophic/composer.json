@@ -10,8 +10,8 @@
     "homepage": "https://neurophic.ai",
     "license": "MIT",
     "support": {
-        "issues": "https://github.com/neurophic/neurophic-php/issues",
-        "source": "https://github.com/neurophic/neurophic-php",
+        "issues": "https://github.com/neurophic/neurophic-sdk-php/issues",
+        "source": "https://github.com/neurophic/neurophic-sdk-php",
         "docs": "https://neurophic.ai/docs/sdk/php"
     },
     "require": {
